@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1f0">
+  <title>小茶灵·工具集 — 一个暗号，找到你需要的工具</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main id="home" class="home">
+    <section class="cabinet" aria-label="五位暗号提取资源">
+      <i class="corner top-left" aria-hidden="true"></i><i class="corner top-right" aria-hidden="true"></i>
+      <i class="corner bottom-left" aria-hidden="true"></i><i class="corner bottom-right" aria-hidden="true"></i>
+      <span class="ornament ornament-top" aria-hidden="true">❖</span><span class="ornament ornament-bottom" aria-hidden="true">❖</span>
+      <button id="upload-entry" class="upload-entry"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v6h16v-6"/></svg><span>上传资源</span></button>
+      <h1><span class="spark" aria-hidden="true">✧</span>小茶灵<span class="title-dot">·</span>工具集</h1>
+      <p class="subtitle">一个暗号，找到你需要的工具</p>
+      <form id="extract-form">
+        <div class="lock" aria-label="五位数字暗号">
+          <label class="slot"><span class="sr-only">暗号第 1 位</span><input class="digit" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" placeholder="2" aria-label="暗号第 1 位"></label>
+          <label class="slot"><span class="sr-only">暗号第 2 位</span><input class="digit" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" placeholder="8" aria-label="暗号第 2 位"></label>
+          <label class="slot"><span class="sr-only">暗号第 3 位</span><input class="digit" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" placeholder="6" aria-label="暗号第 3 位"></label>
+          <label class="slot"><span class="sr-only">暗号第 4 位</span><input class="digit" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" placeholder="1" aria-label="暗号第 4 位"></label>
+          <label class="slot"><span class="sr-only">暗号第 5 位</span><input class="digit" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" placeholder="9" aria-label="暗号第 5 位"></label>
+        </div>
+        <button type="submit" id="extract" class="extract">搜索暗号 / 提取资源</button>
+        <p id="home-error" class="home-error" role="alert"></p>
+      </form>
+    </section>
+    <div class="quiet-controls">
+      <button class="help-trigger" aria-label="查看官方暗号与帮助">ⓘ <span>暗号说明</span></button>
+      <span class="small-divider">·</span><button class="theme-trigger" aria-label="切换白色或木盒主题">切换木盒主题</button>
+    </div>
+  </main>
+  <main id="workspace" class="workspace" hidden>
+    <div id="page-background" hidden aria-hidden="true"></div>
+    <header class="page-header">
+      <a href="/" class="brand">✧ 小茶灵·工具集</a>
+      <div class="header-actions"><button class="theme-trigger">切换主题</button><button class="help-trigger" aria-label="帮助">ⓘ</button><button class="account-trigger">我的车位</button><button id="admin-entry" hidden>管理后台</button></div>
+    </header>
+    <section id="content" class="content"></section>
+    <footer class="page-footer">一个暗号，找到你需要的工具</footer>
+  </main>
+  <dialog id="dialog"><div class="dialog-top"><h2 id="dialog-title"></h2><button id="dialog-close" aria-label="关闭窗口">×</button></div><div id="dialog-body"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

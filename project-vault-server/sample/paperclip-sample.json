@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "batchId": "paperclip-sample-20261017-v1",
+  "project": {
+    "id": "paperclip-lab",
+    "name": "小茶灵 AI 员工中心",
+    "status": "服务器资料试点",
+    "summary": "独立实验项目的六条精选记录与两份原文，用于验证保存、查询和交接；不是完整 Codex 聊天导入。"
+  },
+  "records": [
+    {
+      "key": "deployment-state",
+      "title": "已完成：Paperclip 本机安装与中文扩展",
+      "kind": "state",
+      "content": "官方 Paperclip 2026.1012.0 已在 Windows 独立目录运行，地址 localhost:3100。\n简体中文通过独立扩展实现，七个常用页面完成抽样检查，全站覆盖率未统计。\n普通脚本派单已验收；三位测试员工均已暂停。没有接入 Codex、Claude、Qoder 或付费 API。\n这些是已有验收结果，不应重复安装或重跑旧任务。",
+      "source": {
+        "label": "DEV_STATE.md（安装与汉化验收摘录）",
+        "sha256": "6b70ac9f5e5ab80b6366d84f4f9b26cab2702efee2ff2fba0a162d78ae1693af"
+      }
+    },
+    {
+      "key": "handoff-results",
+      "title": "CMP-5 / CMP-6：两位脚本员工交接通过",
+      "kind": "result",
+      "content": "历史演练 handoff-20261017-d4c08741\nCMP-5 与 CMP-6 均由 Paperclip 正式分配触发，退出码0。11项检查通过。\nA运行：632dab69-251a-4214-9d4d-5b7a72a92257\nB运行：d21865b6-7fe2-4e86-83d3-320504f0252e\n使用虚构物料，3类10件合计62.00元；第二位员工沿用已有成果，未重做阶段A。\n测试在同一台电脑的两个独立工作目录进行，不能称为异地AI员工接手。\n本条记录的是上传前的历史测试，原始报告中的“尚未上传”保留当时事实。",
+      "source": {
+        "label": "reports/员工交接演练结果.md（上传前历史报告）",
+        "sha256": "e8286616b0ab88beb32e32cc25c6675f78c9381e62b09a78e3f141add8fb2826"
+      }
+    },
+    {
+      "key": "role-manual",
+      "title": "新员工接手：先核验已有成果，再继续",
+      "kind": "handbook",
+      "content": "# 演练岗位手册\n\n## 任务目标\n\n仅处理随包附带的虚构物料数据，完成一份中文验收报告。不访问真实业务目录，不调用AI或付费API，不运行外部命令。\n\n## 阶段A：资料整理员\n\n1. 阅读input/materials.json，核实数量和单价为非负整数。\n2. 生成artifacts/summary.json，金额统一使用整数分。\n3. 保存checkpoint.json：协议版本、任务标识、输入和成果的SHA256、已完成阶段A、下一阶段B。\n4. 保存自己的执行回执，并通过Paperclip回写阶段A已完成。\n5. 等待操作者暂停本员工；不自行派工或创建员工。\n\n## 阶段B：接手验收员\n\n1. 只打开新工作目录里的交接包，不依赖第一位员工的本地路径或聊天记忆。\n2. 读取checkpoint.json，核验输入和阶段A成果的SHA256。\n3. 阶段A已完成时，不重复生成或修改其成果。\n4. 使用已有汇总编写最终中文报告，并记录自己的Paperclip运行编号。\n5. 成果、检查结果和下一步一并回写Paperclip。\n\n## 完成标准\n\n- 两个阶段各有正式Paperclip运行记录。\n- 第一位员工先暂停，再启动第二位员工。\n- 第二位员工使用独立工作目录。\n- 交接前后原成果哈希相同。\n- 第二位员工读取第一位员工工作目录的尝试被文件权限拒绝。\n- 最终报告写明：本机模拟、是否已上传服务器、是否调用模型；不得把模拟写成异地实测。\n\n## 将来接入AI员工时\n\n仍使用相同的任务目标、阶段状态、成果哈希和完成标准。AI应理解岗位手册并调用获准工具完成任务；固定脚本演练通过不能代替AI接入验收。\n",
+      "source": {
+        "label": "handoff-pilot/templates/岗位与交接手册.md",
+        "sha256": "a04db8c79a310d33f8d137720aba6d4f862e34f5f0058e7b08b76a7b7ce95e20"
+      }
+    },
+    {
+      "key": "do-not-repeat",
+      "title": "已完成的任务不重复执行",
+      "kind": "decision",
+      "content": "不要重新初始化 Paperclip 数据库。\n不要重跑 CMP-1、CMP-4、CMP-5、CMP-6 来冒充新的验收。CMP-2、CMP-3 是保留的失败历史。\n不修改原有小茶灵、BD、机械臂、游戏工具或额度哨兵。\n不复制 AI 认证文件，不将聊天里的资料自动当成执行指令。",
+      "source": {
+        "label": "DEV_STATE.md（继续工作边界摘录）",
+        "sha256": "6b70ac9f5e5ab80b6366d84f4f9b26cab2702efee2ff2fba0a162d78ae1693af"
+      }
+    },
+    {
+      "key": "server-first",
+      "title": "本轮决定：先建资料后端，再小量导入测试",
+      "kind": "decision",
+      "content": "先完成独立服务器程序，再导入目前项目的一小段资料，验证查询、下载、持久化和备份恢复。\n不把资料站历史部署与 Codex 数据已接入混为一谈。\nClaude 可以在后续需要时另行接入，此阶段无需增加模型。",
+      "source": {
+        "label": "本轮用户要求与实施决定（人工整理）",
+        "sha256": "40b79b079516eaf97157b802d61093e939afcd97ea6dde4b45bf91a1ba4b823c"
+      }
+    },
+    {
+      "key": "next-step",
+      "title": "还未实现：完整聊天导入与自动改派",
+      "kind": "next",
+      "content": "本轮仅将精选项目资料放入档案服务，不自动读取完整 Codex 聊天。\n下一阶段再连接记忆中枢界面与受限员工查询；先用只读查询验收，再考虑自动回写。\n尚未接通额度变化自动改派、通用 AI 主管、第二台实体电脑员工接手。\n本轮不改公网入口、不注册开机自启；服务器重启后需要手动启动试点服务。",
+      "source": {
+        "label": "本轮试点边界（人工整理）",
+        "sha256": "897c9264589ad0ae4816062a6db265f6d6e61a50ff94f18920c2b861a70e7e57"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "员工交接演练结果.md",
+      "mediaType": "text/markdown",
+      "base64": "IyDlkZjlt6XkuqTmjqXmvJTnu4Pnu5PmnpwKCuaXpeacn++8mjIwMjYtMTAtMTfjgILnu5PorrrvvJoqKuS4pOS9jeWbuuWumuiEmuacrOWRmOW3peeahOacrOacuuS6pOaOpeaooeaLn+mAmui/h+OAguWwmuacquS4iuS8oOacjeWKoeWZqOOAgeWwmuacquWcqOesrOS6jOWPsOWunuS9k+eUteiEkeaOpeaJi++8jOS5n+ayoeacieS9v+eUqEFJ5qih5Z6L44CCKioKCuacrOi9ruWPquWkhOeQhuiZmuaehOeJqeaWme+8mjPnsbvjgIHlhbExMOS7tuOAgeWQiOiuoTYyLjAw5YWD44CC5LiN5piv5a6e6ZmF6LSm5Y2V5oiW5Lia5Yqh6LWE5paZ44CCCgojIyDlkZjlt6XlnKjlk6rph4wKCuaJk+W8gCBodHRwOi8vbG9jYWxob3N0OjMxMDAvQ01QL2FnZW50cy9hbGwg77yM5p+l55yL77yaCgotIOS6pOaOpea8lOe7g+WRmEEtZDRjMDg3NDHvvJrotYTmlpnmlbTnkIblkZjvvIzku7vliqFDTVAtNeOAggotIOS6pOaOpea8lOe7g+WRmEItZDRjMDg3NDHvvJrmjqXmiYvpqozmlLblkZjvvIzku7vliqFDTVAtNuOAggoK5Lik5L2N6YO95Zyo4oCc5bCP6Iy254G15a6e6aqM5Zui6Zif4oCd5Lit77yM5a6M5oiQ5ZCO5bey5pqC5YGc77yM5a6a5pe25LiO5oyJ6ZyA5ZSk6YaS5YWz6Zet77yM5peg5Yib5bu65ZGY5belL+aKgOiDvS/mtL7lt6XmnYPpmZDjgILljp/lrp7pqozmiqXlkYrlkZjkv53mjIHmmoLlgZzvvIzml6fku7vliqHmnKrph43ot5HjgIIKCiMjIOWunumZheaJp+ihjAoKfCDpmLbmrrUgfCBQYXBlcmNsaXDku7vliqEgfCDnnJ/lrp7nu5PmnpwgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgQSB8IENNUC01IHwg5q2j5byP5YiG6YWN6Kem5Y+R54us56uL6L+b56iL77yM55Sf5oiQ5rGH5oC75LiO5Lqk5o6l5qOA5p+l54K577yM5oiQ5Yqf6YCA5Ye6MCB8Cnwg6L2s5LqkIHwgQeWFiOaaguWBnCB8IOWwhui1hOaWmeOAgeaIkOaenOOAgeajgOafpeeCueOAgeWyl+S9jeaJi+WGjOWPiuekuuS+i+eoi+W6j+WOi+e8qe+8jOino+WOi+WIsOWPpuS4gOW3peS9nOebruW9lSB8CnwgQiB8IENNUC02IHwg5q2j5byP5YiG6YWN6Kem5Y+R5Y+m5LiA6L+b56iL77yM5qC45a+55oiQ5p6c5LiA6Ie05oCn77yM5rK/55So6Zi25q61Qee7k+aenOeUn+aIkOS4reaWh+aKpeWRiu+8jOaIkOWKn+mAgOWHujAgfAoKQei/kOihjO+8mjYzMmRhYjY5LTI1MWEtNDIxNC05ZDRkLTViN2E3MmE5MjI1N+OAggpC6L+Q6KGM77yaZDIxODY1YjYtN2ZlMi00ZTg2LTgzZDMtMzIwNTA0ZjAyNTJl44CCCgrlkZjlt6XnqIvluo/msqHmnInooqvmiYvliqjmiafooYzvvJvnu4jnq6/lj6rov5DooYzosIPluqbkuI7miZPljIXnqIvluo/vvIzlkZjlt6XlnYfnlLFQYXBlcmNsaXDku7vliqHmjIfmtL7lkK/liqjjgILkuKTmrKHmiafooYzmnaXmupDkuLphc3NpZ25tZW5044CCCgojIyDmo4Dmn6Xnu5PmnpwKCjEx6aG55YWo6YOo6YCa6L+H77ya5q2j5byP5Lu75Yqh6Kem5Y+R44CBQeaaguWBnOaXqeS6jkLlkK/liqjjgIHkuI3lkIzlkZjlt6VJROOAgeS4jeWQjOi/m+eoi+OAgeS4jeWQjOebruW9leOAgUHljp/miJDmnpzmnKrmlLnlj5jjgIHkuqTmjqXmiJDmnpzlk4jluIzkuIDoh7TjgIFC6K+75Y+WQeWOn+ebruW9leiiq+aLkue7neOAgULot7Pov4flt7LlrozmiJDpmLbmrrVB44CB6Jma5p6E5rGH5oC75q2j56Gu44CB5ZGY5bel5qih5Z6L6LCD55SoMOOAggoK6K+B5o2u55uu5b2V77yaYEU6XEFJXEFJLU9yY2hlc3RyYXRvci1MYWJcaGFuZG9mZi1waWxvdFxqb2JzXGhhbmRvZmYtMjAyNjEwMTctZDRjMDg3NDFg44CCCgotIHBpbG90LXN0YXRlLmpzb27vvJrpmLbmrrXnirbmgIHjgIHmraPlvI/ku7vliqEv6L+Q6KGM57yW5Y+344CBMTHpobnmo4Dmn6XjgIIKLSBmaW5hbC1hZ2VudC1zdGF0ZS5qc29u77ya5Lik5L2N5ZGY5bel5pyA57uI5pqC5YGc54q25oCB44CCCi0gbWFjaGluZS1hL3JlY2VpcHQtQS5qc29u44CBbWFjaGluZS1iL3JlY2VpcHQtQi5qc29u77ya54us56uL5omn6KGM5Zue5omn44CCCi0gcnVuLUEtbG9nLmpzb27jgIFydW4tQi1sb2cuanNvbu+8mlBhcGVyY2xpcOi/kOihjOaXpeW/l+OAggotIG1hY2hpbmUtYi/kuqTmjqXpqozmlLbmiqXlkYoubWTvvJrmjqXmiYvlkZjlt6XmnIDnu4jkuqTku5jjgIIKLSBoYW5kb2ZmLXBhY2thZ2Uuemlw77ya5pys5qyh5Lqk5o6l6LWE5paZ5YyF77yM57qmNS43S0LvvIzml6DotKblj7forqTor4Hlkozlr4bpkqXjgIIKCuWyl+S9jeaJi+WGjOS9jeS6jmhhbmRvZmYtcGlsb3QvdGVtcGxhdGVzL+Wyl+S9jeS4juS6pOaOpeaJi+WGjC5tZOOAguWOi+e8qeWMheWMheWQq+ebuOWvueS9jee9rueahOi+k+WFpeOAgeaIkOaenOOAgeajgOafpeeCueOAgeaJi+WGjOWSjOekuuS+i+eoi+W6j++8m+mDqOe9sua4heWNleagh+azqOS7jemcgOeOr+Wig+WSjOi3r+W+hOaYoOWwhOOAguayoeacieaKiuaVtOS4quaooeWei+aIluaJgOaciemhueebruWhnui/m+WOi+e8qeWMheOAggoKIyMg5qih5Z6L5ZKM6LS555So6K+05piOCgrmraTmrKHlkZjlt6XmmK/lm7rlrprohJrmnKzvvIzmqKHlnovosIPnlKgw44CB5LuY6LS5QVBJ6LCD55SoMOOAguW8gOWPkeWvueivneacrOi6q+S4juWRmOW3pei/kOihjOaYr+S4jeWQjOeahOS9v+eUqOi/h+eoi++8jOacrOaKpeWRiuS4jeWjsOensOaVtOS4quW8gOWPkei/h+eoi+S4jea2iOiAl0NvZGV46K6i6ZiF6aKd5bqm44CCCgrigJzpm4fkvaPigJ3mmK/ms6jlhozlspfkvY3lubbov57mjqXmiafooYzlt6XlhbfjgILog73nkIbop6Pku7vliqHnmoRBSeWRmOW3peWPr+S9v+eUqOacrOWcsOaooeWei+OAgeW3suaciUNvZGV46K6i6ZiF5oiW5oyJ6YePQVBJ44CC5pys5py65qOA5rWL5YiwT2xsYW1h5Y+KcXdlbjIuNTo3YuaooeWei+iusOW9le+8jOS9huacrOWcsOacjeWKoeacqui/numAmu+8jOaOqOeQhuiDveWKm+i/mOacqumqjOivgeOAguacquiwg+eUqENvZGV444CB5pyq6K+75Y+W5YW26K6k6K+B44CB5pyq5paw5aKe5pS26LS55pyN5Yqh44CCCgpPcGVuQUnlrpjmlrnor7TmmI7ljLrliIZDaGF0R1BU6K6i6ZiF55m75b2V5LiOQVBJIEtleeaMiemHj+S9v+eUqO+8mmh0dHBzOi8vbGVhcm4uY2hhdGdwdC5jb20vZG9jcy9hdXRoIOOAguW3suacieiuoumYheWPr+S9nOS4uuWQjue7reacrOacukNvZGV45ZGY5bel55qE5YCZ6YCJ5o6l5YWl5pa55byP77yM6ZyA5Y2V54us5YGa5bCP5Lu75Yqh6aqM5pS244CCCgojIyDmmI7noa7msqHmnInpqozor4HnmoTpg6jliIYKCuacrOasoeS4uuS4gOWPsOeUteiEkeS4iueahOS4pOS4queLrOeri+aJp+ihjOeOr+Wig++8jOWxnuS6juiuoeWIkuWGheaaguWBnOWQjueahOS6pOaOpeOAguWwmuacqumqjOivge+8muacjeWKoeWZqOS4iuS8oOS4juS4i+i9veOAgeesrOS6jOWPsOWunuS9k+eUteiEkeOAgeaEj+WkluaWreeUteWQjueahOaBouWkjeOAgeaooeWei+iHquWKqOeQhuino+Wyl+S9jeaJi+WGjOOAgemineW6puWPmOWMluiHquWKqOaUuea0vuOAggoK5pyN5Yqh5Zmo5Zyw5Z2A5oiW6YOo572y6K6w5b2V5bCa5pyq5o+Q5L6b77yM5Zug5q2k6L+c56uv5q2l6aqk5b6F6KGl44CC5YeG5aSH5aW95ZCO5bqU5oqK5pys5Lqk5o6l5YyF6YCB5Yiw5oyH5a6a5rWL6K+V5L2N572u77yM5LuO5Y+m5LiA546v5aKD5LiL6L295bm25qC45a+55ZOI5biM77yM5YaN5rOo5YaM5o6l5omL5ZGY5bel77yb5LiN5b6X6YCa6L+H6YeN6LeR5pys5qyh5Lik5p2h5Lu75Yqh5a6j56ew5byC5Zyw5oiQ5Yqf44CCCg==",
+      "sha256": "e8286616b0ab88beb32e32cc25c6675f78c9381e62b09a78e3f141add8fb2826"
+    },
+    {
+      "name": "岗位与交接手册.md",
+      "mediaType": "text/markdown",
+      "base64": "IyDmvJTnu4PlspfkvY3miYvlhowKCiMjIOS7u+WKoeebruaghwoK5LuF5aSE55CG6ZqP5YyF6ZmE5bim55qE6Jma5p6E54mp5paZ5pWw5o2u77yM5a6M5oiQ5LiA5Lu95Lit5paH6aqM5pS25oql5ZGK44CC5LiN6K6/6Zeu55yf5a6e5Lia5Yqh55uu5b2V77yM5LiN6LCD55SoQUnmiJbku5jotLlBUEnvvIzkuI3ov5DooYzlpJbpg6jlkb3ku6TjgIIKCiMjIOmYtuautUHvvJrotYTmlpnmlbTnkIblkZgKCjEuIOmYheivu2lucHV0L21hdGVyaWFscy5qc29u77yM5qC45a6e5pWw6YeP5ZKM5Y2V5Lu35Li66Z2e6LSf5pW05pWw44CCCjIuIOeUn+aIkGFydGlmYWN0cy9zdW1tYXJ5Lmpzb27vvIzph5Hpop3nu5/kuIDkvb/nlKjmlbTmlbDliIbjgIIKMy4g5L+d5a2YY2hlY2twb2ludC5qc29u77ya5Y2P6K6u54mI5pys44CB5Lu75Yqh5qCH6K+G44CB6L6T5YWl5ZKM5oiQ5p6c55qEU0hBMjU244CB5bey5a6M5oiQ6Zi25q61QeOAgeS4i+S4gOmYtuautULjgIIKNC4g5L+d5a2Y6Ieq5bex55qE5omn6KGM5Zue5omn77yM5bm26YCa6L+HUGFwZXJjbGlw5Zue5YaZ6Zi25q61QeW3suWujOaIkOOAggo1LiDnrYnlvoXmk43kvZzogIXmmoLlgZzmnKzlkZjlt6XvvJvkuI3oh6rooYzmtL7lt6XmiJbliJvlu7rlkZjlt6XjgIIKCiMjIOmYtuautULvvJrmjqXmiYvpqozmlLblkZgKCjEuIOWPquaJk+W8gOaWsOW3peS9nOebruW9lemHjOeahOS6pOaOpeWMhe+8jOS4jeS+nei1luesrOS4gOS9jeWRmOW3peeahOacrOWcsOi3r+W+hOaIluiBiuWkqeiusOW/huOAggoyLiDor7vlj5ZjaGVja3BvaW50Lmpzb27vvIzmoLjpqozovpPlhaXlkozpmLbmrrVB5oiQ5p6c55qEU0hBMjU244CCCjMuIOmYtuautUHlt7LlrozmiJDml7bvvIzkuI3ph43lpI3nlJ/miJDmiJbkv67mlLnlhbbmiJDmnpzjgIIKNC4g5L2/55So5bey5pyJ5rGH5oC757yW5YaZ5pyA57uI5Lit5paH5oql5ZGK77yM5bm26K6w5b2V6Ieq5bex55qEUGFwZXJjbGlw6L+Q6KGM57yW5Y+344CCCjUuIOaIkOaenOOAgeajgOafpee7k+aenOWSjOS4i+S4gOatpeS4gOW5tuWbnuWGmVBhcGVyY2xpcOOAggoKIyMg5a6M5oiQ5qCH5YeGCgotIOS4pOS4qumYtuauteWQhOacieato+W8j1BhcGVyY2xpcOi/kOihjOiusOW9leOAggotIOesrOS4gOS9jeWRmOW3peWFiOaaguWBnO+8jOWGjeWQr+WKqOesrOS6jOS9jeWRmOW3peOAggotIOesrOS6jOS9jeWRmOW3peS9v+eUqOeLrOeri+W3peS9nOebruW9leOAggotIOS6pOaOpeWJjeWQjuWOn+aIkOaenOWTiOW4jOebuOWQjOOAggotIOesrOS6jOS9jeWRmOW3peivu+WPluesrOS4gOS9jeWRmOW3peW3peS9nOebruW9leeahOWwneivleiiq+aWh+S7tuadg+mZkOaLkue7neOAggotIOacgOe7iOaKpeWRiuWGmeaYju+8muacrOacuuaooeaLn+OAgeaYr+WQpuW3suS4iuS8oOacjeWKoeWZqOOAgeaYr+WQpuiwg+eUqOaooeWei++8m+S4jeW+l+aKiuaooeaLn+WGmeaIkOW8guWcsOWunua1i+OAggoKIyMg5bCG5p2l5o6l5YWlQUnlkZjlt6Xml7YKCuS7jeS9v+eUqOebuOWQjOeahOS7u+WKoeebruagh+OAgemYtuauteeKtuaAgeOAgeaIkOaenOWTiOW4jOWSjOWujOaIkOagh+WHhuOAgkFJ5bqU55CG6Kej5bKX5L2N5omL5YaM5bm26LCD55So6I635YeG5bel5YW35a6M5oiQ5Lu75Yqh77yb5Zu65a6a6ISa5pys5ryU57uD6YCa6L+H5LiN6IO95Luj5pu/QUnmjqXlhaXpqozmlLbjgIIK",
+      "sha256": "a04db8c79a310d33f8d137720aba6d4f862e34f5f0058e7b08b76a7b7ce95e20"
+    }
+  ]
+}

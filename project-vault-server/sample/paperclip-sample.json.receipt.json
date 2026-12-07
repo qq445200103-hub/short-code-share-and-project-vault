@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "batchId": "paperclip-sample-20261017-v1",
+  "records": 6,
+  "artifacts": 2,
+  "bytes": 13578,
+  "sha256": "000aae5cc991ae76b3525d1271723f72985248dbde8260db5baf211aefb42123",
+  "fullCodexImport": false,
+  "aiCalls": 0,
+  "allowlistedSourceFiles": 4
+}

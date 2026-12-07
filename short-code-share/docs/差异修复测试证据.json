@@ -1,0 +1,363 @@
+{
+  "date": "2026-10-13",
+  "baseline": {
+    "passed": 31,
+    "failed": 0,
+    "seconds": 11.05
+  },
+  "final": {
+    "passed": 57,
+    "failed": 0,
+    "seconds": 20.88,
+    "warnings": 2
+  },
+  "scope": "隔离的临时 SQLite 和真实临时文件；不写入用户的实际资料",
+  "warnings": [
+    "Starlette TestClient 对 httpx 的弃用提示",
+    "anyio BlockingPortal 别名弃用提示"
+  ],
+  "tests": [
+    {
+      "name": "test_p_home_link_and_legacy_link",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.376,
+      "result": "passed"
+    },
+    {
+      "name": "test_profile_images_theme_persist_permission_and_export",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.377,
+      "result": "passed"
+    },
+    {
+      "name": "test_private_profile_picture_checks_every_request",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.416,
+      "result": "passed"
+    },
+    {
+      "name": "test_avatar_cannot_bind_other_space_or_non_image_or_css",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.382,
+      "result": "passed"
+    },
+    {
+      "name": "test_order_persisted_no_duplicates_cross_space_and_export",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.437,
+      "result": "passed"
+    },
+    {
+      "name": "test_file_metadata_edit_keeps_original_bytes_and_rechecks_publication",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.335,
+      "result": "passed"
+    },
+    {
+      "name": "test_official_submission_approval_idempotence_and_withdraw[66666-\\u54c1\\u724c-text--\\u54c1\\u724c\\u548c\\u8054\\u7cfb\\u65b9\\u5f0f\\u8bf4\\u660e]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.352,
+      "result": "passed"
+    },
+    {
+      "name": "test_official_submission_approval_idempotence_and_withdraw[10000-\\u9879\\u76ee-link-https://github.com/vastsa/FileCodeBox-\\u4e00\\u4e2a\\u9879\\u76ee\\u5730\\u5740]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.327,
+      "result": "passed"
+    },
+    {
+      "name": "test_announcement_admin_only_and_tool_navigation_categories",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.332,
+      "result": "passed"
+    },
+    {
+      "name": "test_market_rejects_out_of_range_and_official_codes[9999]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.265,
+      "result": "passed"
+    },
+    {
+      "name": "test_market_rejects_out_of_range_and_official_codes[100000]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.248,
+      "result": "passed"
+    },
+    {
+      "name": "test_market_rejects_out_of_range_and_official_codes[11111]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.243,
+      "result": "passed"
+    },
+    {
+      "name": "test_market_rejects_out_of_range_and_official_codes[66666]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.234,
+      "result": "passed"
+    },
+    {
+      "name": "test_market_rejects_out_of_range_and_official_codes[88888]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.258,
+      "result": "passed"
+    },
+    {
+      "name": "test_market_rejects_out_of_range_and_official_codes[10000]",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.252,
+      "result": "passed"
+    },
+    {
+      "name": "test_blank_titles_malformed_urls_and_submission_limits",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.361,
+      "result": "passed"
+    },
+    {
+      "name": "test_v1_migration_keeps_code_owner_file_expiry_and_is_repeatable",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.383,
+      "result": "passed"
+    },
+    {
+      "name": "test_future_database_version_is_not_downgraded",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.107,
+      "result": "passed"
+    },
+    {
+      "name": "test_core_home_is_still_minimal",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.248,
+      "result": "passed"
+    },
+    {
+      "name": "test_multiple_local_instances_do_not_overwrite_login_cookies",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.325,
+      "result": "passed"
+    },
+    {
+      "name": "test_legacy_login_cookie_migrates_without_account_reset",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.271,
+      "result": "passed"
+    },
+    {
+      "name": "test_admin_edit_does_not_publish_unreviewed_file",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.329,
+      "result": "passed"
+    },
+    {
+      "name": "test_missing_environment_marker_cannot_reuse_existing_database",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.094,
+      "result": "passed"
+    },
+    {
+      "name": "test_database_mode_blocks_relabelled_environment_marker",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.11,
+      "result": "passed"
+    },
+    {
+      "name": "test_transfer_keeps_original_upload_history_private_and_withdraws_old_market",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.553,
+      "result": "passed"
+    },
+    {
+      "name": "test_legacy_deleted_history_before_transfer_is_not_assigned_to_new_owner",
+      "file": "tests/test_alignment.py",
+      "seconds": 0.351,
+      "result": "passed"
+    },
+    {
+      "name": "test_official_reserved_and_unique",
+      "file": "tests/test_v1.py",
+      "seconds": 0.699,
+      "result": "passed"
+    },
+    {
+      "name": "test_first_free_30_days_and_idempotent_claim",
+      "file": "tests/test_v1.py",
+      "seconds": 0.244,
+      "result": "passed"
+    },
+    {
+      "name": "test_register_login_logout_and_hashes",
+      "file": "tests/test_v1.py",
+      "seconds": 0.461,
+      "result": "passed"
+    },
+    {
+      "name": "test_captcha_single_use_wrong_password",
+      "file": "tests/test_v1.py",
+      "seconds": 0.436,
+      "result": "passed"
+    },
+    {
+      "name": "test_auth_csrf_idor_and_origin",
+      "file": "tests/test_v1.py",
+      "seconds": 0.334,
+      "result": "passed"
+    },
+    {
+      "name": "test_multi_resources_edit_pending_and_public",
+      "file": "tests/test_v1.py",
+      "seconds": 0.419,
+      "result": "passed"
+    },
+    {
+      "name": "test_public_download_is_attachment_and_pending_isolated",
+      "file": "tests/test_v1.py",
+      "seconds": 0.384,
+      "result": "passed"
+    },
+    {
+      "name": "test_private_password_and_admin_audit",
+      "file": "tests/test_v1.py",
+      "seconds": 0.522,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[video.mp4-\\x00\\x00\\x00 ftyp-video/mp4]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.247,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[evil.exe-MZ0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-application/octet-stream]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.245,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[fake.png-not-a-png-image/png]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.246,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[fake.txt-MZ0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-text/plain]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.242,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[attack.svg-<svg onload=alert(1)>-image/svg+xml]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.262,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[attack.html-<script>alert(1)</script>-text/html]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.305,
+      "result": "passed"
+    },
+    {
+      "name": "test_forbidden_and_forged_files[fake.txt-\\x00binary-text/plain]",
+      "file": "tests/test_v1.py",
+      "seconds": 0.275,
+      "result": "passed"
+    },
+    {
+      "name": "test_size_quota_budget_and_delete_capacity",
+      "file": "tests/test_v1.py",
+      "seconds": 0.549,
+      "result": "passed"
+    },
+    {
+      "name": "test_zip_traversal_scripts_and_bombs",
+      "file": "tests/test_v1.py",
+      "seconds": 0.476,
+      "result": "passed"
+    },
+    {
+      "name": "test_expiry_boundaries_and_recovery",
+      "file": "tests/test_v1.py",
+      "seconds": 0.465,
+      "result": "passed"
+    },
+    {
+      "name": "test_reward_early_delayed_failed_unique_and_idempotent",
+      "file": "tests/test_v1.py",
+      "seconds": 0.408,
+      "result": "passed"
+    },
+    {
+      "name": "test_concurrent_reward_and_capacity_and_free_claim",
+      "file": "tests/test_v1.py",
+      "seconds": 0.503,
+      "result": "passed"
+    },
+    {
+      "name": "test_production_isolation_and_no_browser_rewards",
+      "file": "tests/test_v1.py",
+      "seconds": 0.456,
+      "result": "passed"
+    },
+    {
+      "name": "test_permanent_claim_activate_revoke_no_recycling",
+      "file": "tests/test_v1.py",
+      "seconds": 0.442,
+      "result": "passed"
+    },
+    {
+      "name": "test_admin_management_pause_freeze_renew_quota_disable_and_audit",
+      "file": "tests/test_v1.py",
+      "seconds": 0.392,
+      "result": "passed"
+    },
+    {
+      "name": "test_admin_deletes_report_market_and_official_edit",
+      "file": "tests/test_v1.py",
+      "seconds": 0.526,
+      "result": "passed"
+    },
+    {
+      "name": "test_rate_limits_and_security_events",
+      "file": "tests/test_v1.py",
+      "seconds": 0.624,
+      "result": "passed"
+    },
+    {
+      "name": "test_xss_links_safe_and_headers",
+      "file": "tests/test_v1.py",
+      "seconds": 0.331,
+      "result": "passed"
+    },
+    {
+      "name": "test_persistence_and_restart",
+      "file": "tests/test_v1.py",
+      "seconds": 0.293,
+      "result": "passed"
+    },
+    {
+      "name": "test_image_preview_requires_same_permissions",
+      "file": "tests/test_v1.py",
+      "seconds": 0.431,
+      "result": "passed"
+    },
+    {
+      "name": "test_permanent_transfer_requires_source_consent_and_empty_space",
+      "file": "tests/test_v1.py",
+      "seconds": 0.73,
+      "result": "passed"
+    },
+    {
+      "name": "test_host_body_limits_and_local_stop_guard",
+      "file": "tests/test_v1.py",
+      "seconds": 0.239,
+      "result": "passed"
+    },
+    {
+      "name": "test_budget_warning_before_rejection_threshold",
+      "file": "tests/test_v1.py",
+      "seconds": 0.283,
+      "result": "passed"
+    }
+  ]
+}

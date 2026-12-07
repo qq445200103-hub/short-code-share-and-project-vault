@@ -1,0 +1,54 @@
+[
+  {
+    "label": "本地副本1",
+    "schema_version": 3,
+    "original_rows_preserved": {
+      "users": true,
+      "spaces": true,
+      "resources": true,
+      "rewards": true,
+      "market": true,
+      "reports": true
+    },
+    "counts": {
+      "users": 0,
+      "spaces": 4,
+      "resources": 0,
+      "rewards": 0,
+      "market": 0,
+      "reports": 0
+    },
+    "database_integrity": "ok",
+    "foreign_keys": "ok",
+    "source_files_identical": true,
+    "mode": "local-test",
+    "running": true,
+    "url": "http://localhost:8765"
+  },
+  {
+    "label": "本地副本2",
+    "schema_version": 3,
+    "original_rows_preserved": {
+      "users": true,
+      "spaces": true,
+      "resources": true,
+      "rewards": true,
+      "market": true,
+      "reports": true
+    },
+    "counts": {
+      "users": 1,
+      "spaces": 5,
+      "resources": 0,
+      "rewards": 0,
+      "market": 0,
+      "reports": 0
+    },
+    "database_integrity": "ok",
+    "foreign_keys": "ok",
+    "source_files_identical": true,
+    "mode": "local-test",
+    "running": true,
+    "url": "http://localhost:8766"
+  }
+]

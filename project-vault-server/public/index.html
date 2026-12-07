@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小茶灵 · 项目记忆档案</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="seal">茶</span><div><strong>小茶灵</strong><span>项目记忆档案</span></div></div>
+    <p class="rail-label">资料库 / ARCHIVE</p><nav id="projects" aria-label="项目列表"></nav>
+    <div class="rail-bottom"><span class="dot"></span><span id="connection">正在检查连接</span><small>V0.1 · 小规模验收</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><span>工作资料 / 项目档案</span><span class="privacy">加密连接访问 · 未开放公网</span></header>
+    <section class="intro"><div><p class="eyebrow">让下一位员工，从这里接手</p><h1>项目记忆档案<span class="version">试点</span></h1><p class="lead">先保存可核对的事实，再继续下一步工作。</p></div><div class="actions"><button id="import" class="secondary">导入资料包</button><a id="export" class="primary disabled" aria-disabled="true">导出本项目</a><input type="file" id="file" accept=".json,application/json" hidden></div></section>
+    <div id="message" role="status" aria-live="polite"></div>
+    <div class="notice"><strong>当前范围</strong><span>仅导入所选实验项目资料；没有导入完整 Codex 聊天，也没有连接 AI 模型或自动派工。</span></div>
+    <section id="project-view" hidden>
+      <div class="project-heading"><div><p class="eyebrow">当前项目</p><h2 id="project-name"></h2><p id="project-summary"></p></div><div class="counts"><div><strong id="record-count">0</strong><span>条项目记录</span></div><div><strong id="file-count">0</strong><span>份原文附件</span></div></div></div>
+      <div class="work-grid"><section class="record-pane"><div class="section-head"><h3>交接资料</h3><span id="result-count"></span></div><form id="search-form" role="search"><label class="sr-only" for="search">搜索项目记录</label><input id="search" placeholder="查状态、决定、已完成的任务…" maxlength="120"><button class="search-button" type="submit">搜索</button></form><div class="filters" role="group" aria-label="记录类别"><button class="active" data-kind="">全部</button><button data-kind="state">项目状态</button><button data-kind="result">验收结果</button><button data-kind="handbook">接手手册</button><button data-kind="next">下一步</button><button data-kind="decision">决定</button></div><div id="records"></div></section>
+      <article class="reader"><div class="reader-label"><span id="record-kind">选择记录</span><span id="record-revision"></span></div><h3 id="record-title">打开一条资料，查看来源</h3><pre id="record-content"></pre><footer id="record-source"></footer></article></div>
+      <div class="bottom-grid"><section class="attachments"><div class="section-head"><h3>原文附件</h3><span>下载时保留原始字节</span></div><div id="artifacts"></div></section><section class="history"><div class="section-head"><h3>入库记录</h3><span>重复导入不重复建档</span></div><div id="history"></div></section></div>
+    </section>
+    <section id="empty" hidden><h2>资料库已经准备好</h2><p>还没有项目资料。使用“导入资料包”添加经过筛选的 JSON 资料包。</p></section>
+    <footer class="page-footer"><span>原文是资料，不会被自动当作操作指令执行。</span><span id="updated"></span></footer>
+  </main>
+</div>
+</body></html>

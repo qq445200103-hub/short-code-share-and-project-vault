@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-14",
+  "code": 62779,
+  "kind": "monthly",
+  "previous_expiry": "2026/10/20 14:39:58",
+  "current_expiry": "2026/11/19 14:39:58",
+  "added_seconds": 2592000,
+  "added_days": 30,
+  "success_record_time": "2026/10/14 14:46:11",
+  "successful_records_in_same_cycle": 1,
+  "failed_simulations": 3,
+  "status": "active",
+  "checked_read_only": true
+}

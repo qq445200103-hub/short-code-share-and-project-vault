@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-14",
+  "frontend_files_synced": 5,
+  "url": "http://localhost:8766/p/12345",
+  "existing_number_retained": 12345,
+  "existing_users_retained": 1,
+  "actual_status": "pending",
+  "actual_activation_changed": false,
+  "backend_code_changed": false,
+  "regression": {
+    "passed": 4,
+    "failed": 0,
+    "seconds": 1.74,
+    "warnings": 2
+  },
+  "isolated_api_activation_upload_download": "passed",
+  "synthetic_browser_activation_upload_dialog": "passed"
+}

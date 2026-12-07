@@ -1,0 +1,48 @@
+{
+  "commit": "3d2c8ec709e994c44936e4061638fb9d3314a340",
+  "unchanged_files": 7,
+  "files": [
+    {
+      "path": "core/utils.py",
+      "included_sha256": "862299b8fbfbd25faf97b5421b839ac61a2507c3b2ead77d7e212bcc0a77687d",
+      "upstream_sha256": "862299b8fbfbd25faf97b5421b839ac61a2507c3b2ead77d7e212bcc0a77687d",
+      "identical": true
+    },
+    {
+      "path": "core/settings.py",
+      "included_sha256": "78df7acad24dc557fcc701461ed5915c7aed89f6e981346115c4989bfecb302a",
+      "upstream_sha256": "78df7acad24dc557fcc701461ed5915c7aed89f6e981346115c4989bfecb302a",
+      "identical": true
+    },
+    {
+      "path": "core/logger.py",
+      "included_sha256": "ebbdbcafa9e0b120a47c090fa90fa5a3f03dd376027779d34990fc1f05f3284d",
+      "upstream_sha256": "ebbdbcafa9e0b120a47c090fa90fa5a3f03dd376027779d34990fc1f05f3284d",
+      "identical": true
+    },
+    {
+      "path": "core/errors.py",
+      "included_sha256": "04c2bdc63441556c21cfc2386601d8fd911175744a7254f6b9c41be97f5c03a2",
+      "upstream_sha256": "04c2bdc63441556c21cfc2386601d8fd911175744a7254f6b9c41be97f5c03a2",
+      "identical": true
+    },
+    {
+      "path": "core/storage/_base.py",
+      "included_sha256": "1900ee969fd77a230b960e9e3620294626ea8f472350f65bb434931a64c8c095",
+      "upstream_sha256": "1900ee969fd77a230b960e9e3620294626ea8f472350f65bb434931a64c8c095",
+      "identical": true
+    },
+    {
+      "path": "core/storage/local.py",
+      "included_sha256": "8d2067b3519366e0db4d00f87016b2e76e29200485fea677ac028e8219ff4023",
+      "upstream_sha256": "8d2067b3519366e0db4d00f87016b2e76e29200485fea677ac028e8219ff4023",
+      "identical": true
+    },
+    {
+      "path": "apps/base/file_validation.py",
+      "included_sha256": "b12056463f64425986cf00ea49ea4ad676545ab68d2aea87cfc0d1d315b85af9",
+      "upstream_sha256": "b12056463f64425986cf00ea49ea4ad676545ab68d2aea87cfc0d1d315b85af9",
+      "identical": true
+    }
+  ]
+}
